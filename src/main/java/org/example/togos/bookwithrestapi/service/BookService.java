@@ -9,9 +9,6 @@ import java.util.List;
 public class BookService {
     int idCounter=0;
    private List<Book> books = new ArrayList<>();
-//    public void setBooks(List<Book> books) {
-//        this.books = books;
-//    }
     public BookService(){
         books.add(new Book((int) idCounter++,"Book 1","Author 1",30));
         books.add(new Book((int) idCounter++,"Book 2","Author 2",20));
@@ -49,7 +46,7 @@ public class BookService {
         for (int i = 0; i < books.size(); i++) {
             if (books.get(i).getId() == id) {
                 books.remove(i);
-                return; // əlavə et
+                return;
             }
         }
     }
